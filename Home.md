@@ -3,4 +3,4 @@
 ## We love this application...
 and we hope you do TOO!
 
-[Yahoo](www.yahoo.com)
+[WP](https://www.washingtonpost.com)
